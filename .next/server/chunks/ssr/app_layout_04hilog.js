@@ -1,0 +1,3 @@
+module.exports=[62925,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function({children:a}){return(0,b.jsx)("html",{lang:"en",className:"h-full bg-slate-900",children:(0,b.jsx)("body",{className:"h-full antialiased text-slate-100 selection:bg-blue-500/30 selection:text-white",children:a})})},"metadata",0,{title:"IntelliDoc Ingestion Matrix",description:"Human-in-the-loop Edge AI document processing prototype."}])},19325,a=>{a.n(a.i(62925))}];
+
+//# sourceMappingURL=app_layout_04hilog.js.map
